@@ -9,11 +9,11 @@
   "summary": {
     "assignedCves": 0,
     "publicOriginalContributions": 11,
-    "underCoordination": 9,
-    "originalFindings": 20,
+    "underCoordination": 10,
+    "originalFindings": 21,
     "independentValidations": 5,
     "researchQueue": 0,
-    "trackedResearchRecords": 25
+    "trackedResearchRecords": 26
   },
   "publicEntries": [
     {
@@ -668,7 +668,7 @@
       "project": "Private",
       "status": "under-coordination",
       "date": "2026-12-31",
-      "count": 9,
+      "count": 10,
       "summary": "Reports currently under maintainer review. Evidence, correspondence, and project-specific timelines are retained in the offline research record.",
       "tags": [
         "maintainer review",
