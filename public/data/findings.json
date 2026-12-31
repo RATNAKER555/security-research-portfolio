@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-11",
+  "updated": "2026-12-31",
   "profile": {
     "name": "Ratnaker Gautam",
     "role": "Systems security researcher",
@@ -9,11 +9,11 @@
   "summary": {
     "assignedCves": 0,
     "publicOriginalContributions": 11,
-    "underCoordination": 6,
-    "originalFindings": 17,
+    "underCoordination": 9,
+    "originalFindings": 20,
     "independentValidations": 5,
     "researchQueue": 0,
-    "trackedResearchRecords": 22
+    "trackedResearchRecords": 25
   },
   "publicEntries": [
     {
@@ -667,8 +667,8 @@
       "title": "Coordinated disclosures",
       "project": "Private",
       "status": "under-coordination",
-      "date": "2026-11-05",
-      "count": 6,
+      "date": "2026-12-31",
+      "count": 9,
       "summary": "Reports currently under maintainer review. Evidence, correspondence, and project-specific timelines are retained in the offline research record.",
       "tags": [
         "maintainer review",
