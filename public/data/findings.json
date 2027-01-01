@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "profile": {
     "name": "Ratnaker Gautam",
     "role": "Systems security researcher",
@@ -667,7 +667,7 @@
       "title": "Coordinated disclosures",
       "project": "Private",
       "status": "under-coordination",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "count": 10,
       "summary": "Reports currently under maintainer review. Evidence, correspondence, and project-specific timelines are retained in the offline research record.",
       "tags": [
